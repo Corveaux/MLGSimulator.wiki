@@ -1,0 +1,1 @@
+Welcome to the MLGSimulator wiki! MLGSimulator, also known as Dank Clicker or Headshot Simulator, is a cookie clicker/make-it-rain esque game where you try to be the person with the most dank.
